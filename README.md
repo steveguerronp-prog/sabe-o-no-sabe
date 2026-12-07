@@ -54,6 +54,12 @@ Proyecto desarrollado por:
 - Python.
 - Visual Studio Code.
 - ChatGPT: utilizado como herramienta de apoyo para comprender conceptos de programación, redes y virtualización, organizar la estructura del proyecto, resolver dudas sobre Python, revisar errores y mejorar la documentación.
+- Claude: Inteligencia Artificial utilizada para la generación de líneas de código para poder realizar la transmisión de información de IP a IP
+
+
+## Declaración de IA
+-Durante la fase de desarrollo técnico del videojuego, se utilizó el modelo de lenguaje Claude (Anthropic, 2026) y ChatGPT (OpenAI, 2026) como herramienta de apoyo y asistencia en programación. Su implementación fue fundamental en dos áreas críticas del proyecto: en primer lugar, para la comprensión, estructuración y depuración de protocolos de red destinados a la transmisión de datos de IP a IP (arquitectura cliente-servidor/LAN); y en segundo lugar, como guía conceptual para el diseño y programación de las interfaces gráficas de usuario (UI).
   
 ## Referencias bibliográficas
 OpenAI. (2026). ChatGPT [Modelo de inteligencia artificial]. https://chatgpt.com/
+Anthropic (2026). Claude [Modelo de inteligencia artificial]. https://claude.ai
